@@ -1,0 +1,9 @@
+[install]
+# This helps with package installs
+
+[test]
+# This helps with testing
+
+[runtime]
+# This tells Bun to treat the current folder as the root for "src" imports
+env = { NODE_PATH = "." }
